@@ -1,0 +1,38 @@
+{
+  "name": "skillcheck",
+  "version": "0.1.0",
+  "description": "Lint, score and CI-test agent skill packs (SKILL.md).",
+  "type": "module",
+  "bin": {
+    "skillcheck": "bin/skillcheck.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "check": "node bin/skillcheck.mjs skills examples --no-color",
+    "score": "node bin/skillcheck.mjs skills --no-color"
+  },
+  "keywords": [
+    "agent-skills",
+    "skills",
+    "linter",
+    "ai-agents",
+    "claude",
+    "codex",
+    "ci",
+    "evaluation"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

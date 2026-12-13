@@ -1,0 +1,16 @@
+name: skills
+
+on:
+  pull_request:
+    paths:
+      - "**/SKILL.md"
+
+jobs:
+  skillcheck:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: your-org/skillcheck@v0
+        with:
+          paths: skills
+          min-score: 80

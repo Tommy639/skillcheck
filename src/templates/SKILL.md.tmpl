@@ -1,0 +1,44 @@
+---
+name: {{name}}
+description: Use when the user asks to <task>. Replace this with the concrete input, the action, and the output, plus two or three phrases the user would actually say.
+license: MIT
+---
+
+# {{title}}
+
+<One paragraph: what this skill does, and what done looks like.>
+
+## When to use
+
+- The user asks to <task>.
+- The input is <a file, a log, a pull request, ...>.
+
+## When not to use
+
+- The request is really about <adjacent task>; use <other skill> instead.
+- The user only wants a quick answer and no file changes.
+
+## Workflow
+
+1. Confirm the input and the expected output.
+2. Do the smallest useful pass, and show the result before writing anything.
+3. Verify the result against the checklist in references/checklist.md.
+4. Report what changed, what was checked, and what is still uncertain.
+
+## Example
+
+Input:
+
+~~~text
+<short example input>
+~~~
+
+Output:
+
+~~~text
+<short example output>
+~~~
+
+## References
+
+- [Checklist](references/checklist.md): the checks to run before reporting done.
