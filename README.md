@@ -6,7 +6,7 @@
 
 **Stylelint for agent skills.** 17 checks, one score, zero dependencies.
 
-<sub>Any harness that reads a SKILL.md: Claude Code, Codex, Cursor, DSH, or your own agent.</sub>
+<sub>Any harness that reads a SKILL.md: Claude Code, Codex, Cursor, DSH, or your own agent. · <a href="README.zh-CN.md">中文</a></sub>
 
 </div>
 
@@ -17,7 +17,7 @@ Your agent skills are prompt programs, and they ship without tests.
 A skill that never triggers, burns 8k tokens of context, or tells the agent to pipe a script into a shell looks exactly like a healthy one in a diff. `skillcheck` reads the pack the way a harness does, then turns those failures into a score with a file, a line, and a fix.
 
 ~~~bash
-node bin/skillcheck.mjs skills
+node bin/skillcheck.mjs examples
 ~~~
 
 ~~~text
@@ -102,6 +102,14 @@ Each category starts at 100 and loses points when a rule fails: an error costs t
 | Grade | A+ | A | B | C | D | F |
 
 The score is a gate, not a taste test. A 100 means the skill is well-formed, routable, safe, and cheap to load. It does not mean the task inside is worth doing.
+
+Put the score in your README:
+
+~~~bash
+node bin/skillcheck.mjs skills --badge assets/score.svg
+~~~
+
+The badge takes the lowest score in the scan, so one failing skill cannot hide behind a green badge.
 
 ## Use it in CI
 
@@ -205,7 +213,7 @@ If the harness reads `SKILL.md` with a `name` and `description`, yes. The conven
 ## Development
 
 ~~~bash
-node --test                          # 23 tests
+node --test                          # 24 tests
 node bin/skillcheck.mjs skills       # the repo grades itself
 ~~~
 
