@@ -134,5 +134,5 @@ skillcheck 像 harness 一样读 SKILL.md：描述能不能触发、正文是否
 - [ ] README 首屏 10 秒能看懂
 - [ ] `action.yml` 在一个真实仓库跑通
 - [ ] LICENSE 就位
-- [ ] 替换 README 与 @@action.yml@@ 示例里的 @@your-org@@
-- [ ] 仓库名可用：`skillcheck`（若被占，备选 `skillcheck-cli` / `skill-lint`）
+- [x] 替换 README 与 `action.yml` 示例里的 owner（已替换为 Tommy639）
+- [x] 仓库名可用：已创建为 `Tommy639/skillcheck`

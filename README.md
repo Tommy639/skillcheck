@@ -58,7 +58,7 @@ None of that needs an LLM to detect. It needs a linter.
 Zero dependencies. Node 20+.
 
 ~~~bash
-git clone https://github.com/your-org/skillcheck
+git clone https://github.com/Tommy639/skillcheck
 cd skillcheck
 
 node bin/skillcheck.mjs path/to/skill     # one skill
@@ -117,7 +117,7 @@ As a composite action:
 
 ~~~yaml
 - uses: actions/checkout@v4
-- uses: your-org/skillcheck@v0
+- uses: Tommy639/skillcheck@v0
   with:
     paths: skills
     min-score: 80

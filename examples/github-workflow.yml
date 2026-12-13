@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: your-org/skillcheck@v0
+      - uses: Tommy639/skillcheck@v0
         with:
           paths: skills
           min-score: 80

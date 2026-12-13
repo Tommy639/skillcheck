@@ -47,7 +47,7 @@ skill 正在成为 agent 行为的分发单位：一个目录、一个 `SKILL.md
 零依赖，Node 20+。
 
 ~~~bash
-git clone https://github.com/your-org/skillcheck
+git clone https://github.com/Tommy639/skillcheck
 cd skillcheck
 
 node bin/skillcheck.mjs path/to/skill     # 检查单个 skill
@@ -104,7 +104,7 @@ node bin/skillcheck.mjs skills --badge assets/score.svg
 
 ~~~yaml
 - uses: actions/checkout@v4
-- uses: your-org/skillcheck@v0
+- uses: Tommy639/skillcheck@v0
   with:
     paths: skills
     min-score: 80
